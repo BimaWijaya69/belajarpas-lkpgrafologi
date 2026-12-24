@@ -37,7 +37,7 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-4xl">
         <p className="font-bold text-[#6d28d9]">
-          BelajarPas, Kuis Gaya Belajar
+          ✦ BelajarPas, Kuis Gaya Belajar ✦
         </p>
         <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-extrabold leading-tight sm:text-6xl">
           Belajar udah lama, tapi susah nempel?
