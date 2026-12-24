@@ -21,8 +21,8 @@ export default function Navbar() {
       items={menuItems}
       displaySocials={false}
       displayItemNumbering={true}
-      menuButtonColor="#1e1b4b"
-      openMenuButtonColor="#1e1b4b"
+      menuButtonColor="#4338ca"
+      openMenuButtonColor="#6d28d9"
       colors={["#ddd6fe", "#8b5cf6"]}
       accentColor="#7c3aed"
       logoUrl="/logo.svg"

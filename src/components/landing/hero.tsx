@@ -30,13 +30,13 @@ export function Hero() {
         aria-hidden
         className="absolute -left-24 top-20 size-72 rounded-full bg-fuchsia-300/40 blur-3xl"
       />
-      <div
+      {/* <div
         aria-hidden
         className="absolute -right-24 bottom-10 size-80 rounded-full bg-indigo-300/40 blur-3xl"
-      />
+      /> */}
 
       <div className="relative mx-auto max-w-4xl">
-        <p className="font-bold text-violet-700">
+        <p className="font-bold text-[#6d28d9]">
           BelajarPas, Kuis Gaya Belajar
         </p>
         <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-extrabold leading-tight sm:text-6xl">
