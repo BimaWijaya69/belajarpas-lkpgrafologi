@@ -8,6 +8,25 @@ import { track, type TrackEvent } from "@/lib/tracking";
 import { LeadForm } from "./lead-form";
 import { QuestionCard } from "./question-card";
 import { ResultCard } from "./result-card";
+import { Ear, Eye, Hand } from "lucide-react";
+
+const intro = [
+  {
+    Icon: Eye,
+    name: "Visual",
+    text: "Lebih suka memahami lewat gambar, diagram, dan warna.",
+  },
+  {
+    Icon: Ear,
+    name: "Auditori",
+    text: "Lebih suka memahami lewat penjelasan dan diskusi.",
+  },
+  {
+    Icon: Hand,
+    name: "Kinestetik",
+    text: "Lebih suka memahami lewat praktik dan gerak.",
+  },
+];
 
 type Step = "intro" | "quiz" | "form" | "result";
 
@@ -52,8 +71,25 @@ export function QuizFlow() {
       <div className="text-center">
         <h1 className="text-3xl font-extrabold">Kuis Gaya Belajar</h1>
         <p className="mt-3 text-slate-600">
-          Ada 8 pertanyaan. Pilih jawaban yang paling sesuai dengan kebiasaanmu,
-          tidak ada benar atau salah.
+          Kuis ini membantumu mengenali kecenderungan cara belajar yang paling
+          nyaman buatmu.
+        </p>
+
+        <ul className="mt-6 space-y-3 text-left">
+          {intro.map(({ Icon, name, text }) => (
+            <li key={name} className="flex gap-4 rounded-2xl bg-violet-50 p-4">
+              <Icon aria-hidden className="size-6 shrink-0 text-violet-700" />
+              <p>
+                <strong className="block">{name}</strong>
+                <span className="text-slate-600">{text}</span>
+              </p>
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-6 text-sm text-slate-600">
+          8 pertanyaan. Tidak ada benar atau salah, jawab sesuai kebiasaanmu.
+          Hasilnya gambaran preferensi, bukan penilaian kemampuan.
         </p>
         <Button
           onClick={() => setStep("quiz")}

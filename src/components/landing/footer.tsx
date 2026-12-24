@@ -49,17 +49,17 @@ function GithubIcon({ className = "h-4 w-4" }: { className?: string }) {
 const socialLinks = [
   {
     label: "Instagram",
-    href: "https://instagram.com",
+    href: "https://www.instagram.com/grafologi_indo/",
     renderIcon: () => <InstagramIcon />,
   },
   {
     label: "GitHub",
-    href: "https://github.com",
+    href: "https://github.com/BimaWijaya69/belajarpas-lkpgrafologi",
     renderIcon: () => <GithubIcon />,
   },
   {
     label: "Email",
-    href: "mailto:halo@belajarpas.id",
+    href: "mailto:bimaaatma@gmail.com",
     renderIcon: () => <Mail className="h-4 w-4" />,
   },
 ];

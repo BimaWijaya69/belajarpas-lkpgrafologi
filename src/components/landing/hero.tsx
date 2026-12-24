@@ -1,5 +1,6 @@
 import { Ear, Eye, Hand } from "lucide-react";
 import { StartButton } from "./start-button";
+import ShinyText from "@/components/ShinyText";
 
 const styles = [
   {
@@ -36,9 +37,27 @@ export function Hero() {
       /> */}
 
       <div className="relative mx-auto max-w-4xl">
-        <p className="font-bold text-[#6d28d9]">
-          ✦ BelajarPas, Kuis Gaya Belajar ✦
-        </p>
+        {/* <p className="font-bold text-[#d1beef]"> */}
+        <ShinyText
+          text="✦ BelajarPas, Kuis Gaya Belajar ✦"
+          color="#914dff"
+          shineColor="#d1beef"
+          speed={2}
+          shineWidth={40}
+          softness={0.8}
+          trigger="loop"
+          delay={0}
+          angle={120}
+          bands={1}
+          glow={0}
+          direction="left"
+          easing="smooth"
+          yoyo={false}
+          followPointer={false}
+          pauseOnHover={false}
+          disabled={false}
+        />
+        {/* </p> */}
         <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-extrabold leading-tight sm:text-6xl">
           Belajar udah lama, tapi susah nempel?
         </h1>
