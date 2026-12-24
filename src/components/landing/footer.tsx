@@ -151,7 +151,10 @@ export function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-violet-200 sm:flex-row">
-          <p>&copy; {currentYear ?? ""} BelajarPas. Hak cipta dilindungi.</p>
+          <p>
+            &copy; {currentYear ?? ""} BelajarPas X Bima Wijaya. Hak cipta
+            dilindungi.
+          </p>
           <div className="flex items-center gap-6">
             <Link href="#" className="transition-colors hover:text-white">
               Kebijakan Privasi
