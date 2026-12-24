@@ -8,8 +8,11 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 const font = Plus_Jakarta_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "BelajarPas, Kuis Gaya Belajar",
+  title: "BelajarPas - Bima Wijaya",
   description: "Jawab 8 pertanyaan dan kenali kecenderungan gaya belajarmu.",
+  icons: {
+    icon: "/favicons.svg",
+  },
 };
 
 export default function RootLayout({
