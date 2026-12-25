@@ -1,4 +1,5 @@
 "use client";
+
 import TextLoop from "@/components/TextLoop";
 
 export function Textloop() {

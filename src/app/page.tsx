@@ -9,14 +9,20 @@ import Navbar from "@/components/landing/navbar";
 
 export default function Home() {
   return (
-    <main className="bg-white text-slate-900">
+    <main className="relative overflow-x-clip bg-white text-slate-900">
       <Navbar />
       <TrackPageView />
-      <Hero />
-      <Textloop />
-      <Problem />
-      <Benefits />
-      <HowItWorks />
+      <div className="relative z-20">
+        <Hero />
+      </div>
+      <div className="pointer-events-none relative z-0 overflow-hidden select-none">
+        <Textloop />
+      </div>
+      <div className="relative z-10">
+        <Problem />
+        <Benefits />
+        <HowItWorks />
+      </div>
       <Footer />
     </main>
   );
